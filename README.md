@@ -8,27 +8,26 @@ A simple browser-based Student Enrollment application built using
 **HTML, Bootstrap, jQuery, and JsonPowerDB (JPDB)**. The application
 allows users to add new student records, retrieve existing records using
 Roll Number, update records, and reset the form. It was developed as
-part of the **Login2Xplore JsonPowerDB Micro Project**.
-**Repository:** https://github.com/K-MOHIT1/login2explore
+part of the **Login2Xplore JsonPowerDB Micro Project**. **Repository:**
+[K-MOHIT1/login2explore](https://github.com/K-MOHIT1/login2explore)
 
----
+------------------------------------------------------------------------
 
 ## Table of Contents
 
-- Description
-- Benefits of using JsonPowerDB
-- Features
-- Project Structure
-- Working
-- Installation
-- Illustrations
-- Release History
-- Project Status
-- Security Note
-- Sources
-- License
+-   Description
+-   Benefits of using JsonPowerDB
+-   Features
+-   Project Structure
+-   Working
+-   Installation
+-   Illustrations
+-   Release History
+-   Project Status
+-   Security Note
+-   License
 
----
+------------------------------------------------------------------------
 
 ## Description
 
@@ -41,49 +40,47 @@ inside the **STUDENT-TABLE** relation.
 
 ### Student Details
 
-Field
-
----
-
-Roll Number
-Full Name
-Class
-Birth Date
-Address
-Enrollment Date
+  Field
+  -----------------
+  Roll Number
+  Full Name
+  Class
+  Birth Date
+  Address
+  Enrollment Date
 
 The application automatically checks whether a student already exists
 using **GET_BY_KEY**. If the record exists, the form loads the data for
 updating. Otherwise, it enables the Save option to create a new record.
 
----
+------------------------------------------------------------------------
 
 ## Benefits of using JsonPowerDB
 
-- Fast and lightweight NoSQL database.
-- REST API based communication.
-- Stores data in JSON format.
-- No complex database installation required.
-- Easy integration with JavaScript applications.
-- High performance for CRUD operations.
-- Official helper library (`jpdb-commons.js`) simplifies API calls.
+-   Fast and lightweight NoSQL database.
+-   REST API based communication.
+-   Stores data in JSON format.
+-   No complex database installation required.
+-   Easy integration with JavaScript applications.
+-   High performance for CRUD operations.
+-   Official helper library (`jpdb-commons.js`) simplifies API calls.
 
----
+------------------------------------------------------------------------
 
 ## Features
 
-- Add new student records.
-- Search student using Roll Number.
-- Update existing student details.
-- Client-side validation.
-- Reset the form.
-- Responsive Bootstrap UI.
+-   Add new student records to JsonPowerDB.
+-   Search for a student using Roll Number.
+-   Update existing student details.
+-   Client-side validation.
+-   Reset the form.
+-   Responsive Bootstrap UI.
 
----
+------------------------------------------------------------------------
 
 ## Project Structure
 
-```text
+``` text
 .
 ├── index.html
 ├── app.js
@@ -93,7 +90,7 @@ updating. Otherwise, it enables the Save option to create a new record.
 └── README.md
 ```
 
----
+------------------------------------------------------------------------
 
 ## How the Application Works
 
@@ -101,22 +98,22 @@ updating. Otherwise, it enables the Save option to create a new record.
 2.  After entering the Roll Number, the application checks the database
     using **GET_BY_KEY**.
 3.  If the record is not found:
-    - Remaining fields become editable.
-    - Save and Reset buttons are enabled.
+    -   Remaining fields become editable.
+    -   Save and Reset buttons are enabled.
 4.  If the record exists:
-    - Existing data is loaded automatically.
-    - Update and Reset buttons are enabled.
+    -   Existing data is loaded automatically.
+    -   Update and Reset buttons are enabled.
 5.  Save inserts a new record using **PUT**.
 6.  Update modifies the existing record using **UPDATE**.
 7.  Reset clears the form and restores the initial state.
 
----
+------------------------------------------------------------------------
 
 ## Installation
 
 Clone the repository.
 
-```bash
+``` bash
 git clone https://github.com/K-MOHIT1/login2explore.git
 ```
 
@@ -126,25 +123,21 @@ static web server.
 Before running the project, replace the placeholder connection token
 inside `app.js`.
 
-```javascript
+``` javascript
 const connToken = "<YOUR_CONNECTION_TOKEN>";
 ```
 
----
+------------------------------------------------------------------------
 
 ## Illustrations
 
-Add screenshots inside the **images** folder.
+### Home Screen
 
-```md
 ![Home Screen](images/screenshot.png)
-```
-
----
 
 ## Example API Request
 
-```json
+``` json
 {
   "token": "<YOUR_CONNECTION_TOKEN>",
   "dbName": "SCHOOL-DB",
@@ -157,19 +150,19 @@ Add screenshots inside the **images** folder.
 }
 ```
 
----
+------------------------------------------------------------------------
 
 ## Release History
 
 ### v1.0.0
 
-- Student Enrollment Form completed.
-- Implemented GET_BY_KEY, PUT and UPDATE operations.
-- Added client-side validation.
-- Added responsive Bootstrap interface.
-- Added complete project documentation.
+-   Student Enrollment Form completed.
+-   Implemented GET_BY_KEY, PUT and UPDATE operations.
+-   Added client-side validation.
+-   Added responsive Bootstrap interface.
+-   Added complete project documentation.
 
----
+------------------------------------------------------------------------
 
 ## Project Status
 
@@ -178,14 +171,14 @@ Add screenshots inside the **images** folder.
 Developed as a micro project for the Login2Xplore JsonPowerDB
 assignment.
 
-Future improvements:
+### Future Improvements
 
-- Delete records
-- View all students
-- Better form validation
-- Search by multiple fields
+-   Delete student records
+-   View all student records
+-   Improve form validation
+-   Search using multiple fields
 
----
+------------------------------------------------------------------------
 
 ## Security Note
 
@@ -194,7 +187,7 @@ For security reasons, the actual JsonPowerDB connection token has
 
 Replace
 
-```javascript
+``` javascript
 <YOUR_CONNECTION_TOKEN>
 ```
 
@@ -202,7 +195,7 @@ with your own connection token before running the project.
 
 Never commit your actual token to a public GitHub repository.
 
----
+------------------------------------------------------------------------
 
 ## License
 
